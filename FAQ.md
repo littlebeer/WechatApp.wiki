@@ -5,8 +5,9 @@
 
 示例：
 
-`<view data-alpha-beta="1" data-alphaBeta="2" bindtap="bindViewTap"> DataSet Test </view>`
-`
+`    
+<view data-alpha-beta="1" data-alphaBeta="2" bindtap="bindViewTap"> DataSet Test </view>`
+`    
 Page({
   bindViewTap:function(event){
     event.target.dataset.alphaBeta == 1 // - 会转为驼峰写法
