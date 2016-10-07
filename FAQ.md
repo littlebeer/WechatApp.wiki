@@ -1,7 +1,7 @@
-** 1,事件中如何传递参数？ **
+**1,事件中如何传递参数？**
 > dataset，在组件中可以定义数据，这些数据将会通过事件传递给 SERVICE。 书写方式： 以data-开头，多个单词由连字符-链接，不能有大写(大写会自动转成小写)如data-element-type，最终在 event.target.dataset 中会将连字符转成驼峰elementType。
 
-*** 示例：***
+***示例***
 ````
 <view data-alpha-beta="1" data-alphaBeta="2" bindtap="bindViewTap"> DataSet Test </view>
 
